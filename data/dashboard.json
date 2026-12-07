@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:52:29.543Z",
+  "generatedAt": "2026-12-07T09:20:37.722Z",
   "region": "eu",
   "realm": "eredar",
   "maxLevel": 90,
@@ -18,7 +18,7 @@
     "raiderIO": {
       "online": true
     },
-    "nextUpdateAt": "2026-12-07T01:00:00.000Z"
+    "nextUpdateAt": "2026-12-07T10:00:00.000Z"
   },
   "weeklyProgress": {
     "resetKey": "2026-12-02T05:00:00.000Z",
@@ -42,7 +42,7 @@
           {
             "id": 2888,
             "name": "Nek'zali the Soulcoiler",
-            "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+            "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
             "difficulties": {
               "Raid Finder": 0,
               "Normal": 0,
@@ -108,7 +108,7 @@
           {
             "id": 2883,
             "name": "The Coiled Altar",
-            "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+            "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
             "difficulties": {
               "Raid Finder": 0,
               "Normal": 0,
@@ -2512,6 +2512,10 @@
             "rank": 1
           },
           {
+            "name": "Massendesintegration",
+            "rank": 1
+          },
+          {
             "name": "Erweiterter Kampf",
             "rank": 1
           },
@@ -3837,8 +3841,8 @@
       "talentImportCode": "CwbBAAAAAAAAAAAAAAAAAAAAAAAAAAAMzMDmZMYGzmhZmZbAAAMjZMYGzIzMDAAAwMzMZmZmxsMzMAYGzALgFwMMhsZYzwAYmZMA",
       "wowheadTalentUrl": "https://www.wowhead.com/talent-calc/evoker/preservation",
       "gear": {
-        "created_at": "2026-11-17T14:53:52.424Z",
-        "updated_at": "2026-11-17T14:53:52.424Z",
+        "created_at": "2026-12-07T06:43:07.295Z",
+        "updated_at": "2026-12-07T06:43:07.295Z",
         "source": "s3",
         "item_level_equipped": 335,
         "item_level_total": 0,
@@ -3978,6 +3982,7 @@
           "shoulder": {
             "item_id": 271499,
             "item_level": 334,
+            "enchant": 8029,
             "icon": "inv_shoulder_mail_raidevokerulatek_d_01",
             "name": "Calamitous Echo's Sundered Peaks",
             "item_quality": 4,
@@ -3993,8 +3998,16 @@
             "tier": "36",
             "gems": [],
             "gems_detail": [],
-            "enchants": [],
-            "enchants_detail": [],
+            "enchants": [
+              8029
+            ],
+            "enchants_detail": [
+              {
+                "id": 244019,
+                "name": "Enchant Shoulders - Thalassian Recovery",
+                "icon": "inv_12_profession_enchanting_enchantedvellum_green"
+              }
+            ],
             "bonuses": [
               41,
               13440,
@@ -4558,42 +4571,42 @@
       ],
       "mythicPlusRanks": {
         "overall": {
-          "world": 264736,
-          "region": 64765,
+          "world": 265033,
+          "region": 64782,
           "realm": 894
         },
         "class": {
-          "world": 1622,
-          "region": 593,
+          "world": 1627,
+          "region": 594,
           "realm": 9
         },
         "healer": {
-          "world": 52829,
-          "region": 12779,
+          "world": 52887,
+          "region": 12783,
           "realm": 177
         },
         "class_healer": {
-          "world": 950,
+          "world": 952,
           "region": 269,
           "realm": 4
         },
         "dps": {
-          "world": 1267061,
-          "region": 388585,
+          "world": 1267532,
+          "region": 388627,
           "realm": 5066
         },
         "class_dps": {
-          "world": 18917,
-          "region": 7544,
+          "world": 18922,
+          "region": 7545,
           "realm": 106
         },
         "spec_1467": {
-          "world": 15143,
-          "region": 5875,
+          "world": 15146,
+          "region": 5876,
           "realm": 85
         },
         "spec_1468": {
-          "world": 950,
+          "world": 952,
           "region": 269,
           "realm": 4
         },
@@ -4909,7 +4922,7 @@
                 {
                   "id": 1651,
                   "name": "Onyxia",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-8570.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -4922,7 +4935,7 @@
                 {
                   "id": 1651,
                   "name": "Onyxia",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-8570.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -4964,7 +4977,7 @@
                 {
                   "id": 2525,
                   "name": "Rashok, the Elder",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-112109.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -4988,7 +5001,7 @@
                 {
                   "id": 2520,
                   "name": "Scalecommander Sarkareth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111664.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111768.jpg",
                   "kills": 1
                 }
               ]
@@ -5377,7 +5390,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 2
                 },
                 {
@@ -5413,7 +5426,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 0
                 },
                 {
@@ -5432,7 +5445,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 3
                 },
                 {
@@ -5468,7 +5481,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 2
                 },
                 {
@@ -5487,7 +5500,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 11
                 },
                 {
@@ -5523,7 +5536,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 8
                 },
                 {
@@ -5542,7 +5555,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 3
                 },
                 {
@@ -5578,7 +5591,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 0
                 },
                 {
@@ -6004,7 +6017,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 2
                 },
                 {
@@ -6040,7 +6053,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 0
                 },
                 {
@@ -6059,7 +6072,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 3
                 },
                 {
@@ -6095,7 +6108,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 2
                 },
                 {
@@ -6114,7 +6127,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 11
                 },
                 {
@@ -6150,7 +6163,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 8
                 },
                 {
@@ -6169,7 +6182,7 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143089.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142077.jpg",
                   "kills": 3
                 },
                 {
@@ -6205,7 +6218,7 @@
                 {
                   "id": 2883,
                   "name": "The Coiled Altar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142140.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142472.jpg",
                   "kills": 0
                 },
                 {
@@ -6302,7 +6315,7 @@
                 {
                   "id": 2602,
                   "name": "Queen Ansurek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-119348.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-118481.jpg",
                   "kills": 1
                 }
               ]
@@ -6357,7 +6370,7 @@
                 {
                   "id": 2602,
                   "name": "Queen Ansurek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-119348.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-118481.jpg",
                   "kills": 0
                 }
               ]
@@ -6381,43 +6394,43 @@
                 {
                   "id": 2686,
                   "name": "Loom'ithar",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128577.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2685,
                   "name": "Soulbinder Naazindhri",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-129239.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128319.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2687,
                   "name": "Forgeweaver Araz",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128123.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127526.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2688,
                   "name": "The Soul Hunters",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127558.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127562.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2747,
                   "name": "Fractillus",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127984.jpg",
                   "kills": 3
                 },
                 {
                   "id": 2690,
                   "name": "Nexus-King Salhadaar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-126889.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-125691.jpg",
                   "kills": 3
                 },
                 {
                   "id": 2691,
                   "name": "Dimensius, the All-Devouring",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-129591.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128867.jpg",
                   "kills": 2
                 }
               ]
@@ -6436,43 +6449,43 @@
                 {
                   "id": 2686,
                   "name": "Loom'ithar",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128577.jpg",
                   "kills": 0
                 },
                 {
                   "id": 2685,
                   "name": "Soulbinder Naazindhri",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-129239.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128319.jpg",
                   "kills": 0
                 },
                 {
                   "id": 2687,
                   "name": "Forgeweaver Araz",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128123.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127526.jpg",
                   "kills": 0
                 },
                 {
                   "id": 2688,
                   "name": "The Soul Hunters",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127558.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127562.jpg",
                   "kills": 0
                 },
                 {
                   "id": 2747,
                   "name": "Fractillus",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-127984.jpg",
                   "kills": 0
                 },
                 {
                   "id": 2690,
                   "name": "Nexus-King Salhadaar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-126889.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-125691.jpg",
                   "kills": 1
                 },
                 {
                   "id": 2691,
                   "name": "Dimensius, the All-Devouring",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-129591.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-128867.jpg",
                   "kills": 1
                 }
               ]
@@ -7930,43 +7943,43 @@
       ],
       "mythicPlusRanks": {
         "overall": {
-          "world": 2493084,
-          "region": 787620,
+          "world": 2493951,
+          "region": 787707,
           "realm": 10078
         },
         "class": {
-          "world": 137581,
-          "region": 48209,
+          "world": 137653,
+          "region": 48217,
           "realm": 628
         },
         "tank": {
-          "world": 637708,
-          "region": 200645,
+          "world": 637930,
+          "region": 200659,
           "realm": 2610
         },
         "class_tank": {
-          "world": 63865,
-          "region": 22322,
+          "world": 63891,
+          "region": 22325,
           "realm": 301
         },
         "dps": {
-          "world": 2339495,
-          "region": 723936,
+          "world": 2340329,
+          "region": 724013,
           "realm": 8950
         },
         "class_dps": {
-          "world": 150126,
-          "region": 50264,
+          "world": 150179,
+          "region": 50267,
           "realm": 623
         },
         "spec_577": {
-          "world": 105280,
-          "region": 33010,
+          "world": 105310,
+          "region": 33013,
           "realm": 394
         },
         "spec_581": {
-          "world": 63865,
-          "region": 22322,
+          "world": 63891,
+          "region": 22325,
           "realm": 301
         },
         "spec_1480": {
@@ -13695,22 +13708,22 @@
       ],
       "mythicPlusRanks": {
         "overall": {
-          "world": 2292121,
-          "region": 719790,
-          "realm": 9279
+          "world": 2292900,
+          "region": 719875,
+          "realm": 9282
         },
         "class": {
-          "world": 102646,
-          "region": 37561,
+          "world": 102685,
+          "region": 37567,
           "realm": 489
         },
         "tank": {
-          "world": 534298,
-          "region": 167876,
-          "realm": 2196
+          "world": 534468,
+          "region": 167892,
+          "realm": 2197
         },
         "class_tank": {
-          "world": 35077,
+          "world": 35086,
           "region": 12992,
           "realm": 183
         },
@@ -13735,7 +13748,7 @@
           "realm": 0
         },
         "spec_268": {
-          "world": 35077,
+          "world": 35086,
           "region": 12992,
           "realm": 183
         },
@@ -13960,7 +13973,7 @@
                 {
                   "id": 679,
                   "name": "The Stone Guard",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41894.jpg",
+                  "image": null,
                   "kills": 20
                 },
                 {
@@ -13978,7 +13991,7 @@
                 {
                   "id": 687,
                   "name": "The Spirit Kings",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41565.jpg",
+                  "image": null,
                   "kills": 16
                 },
                 {
@@ -14003,7 +14016,7 @@
                 {
                   "id": 679,
                   "name": "The Stone Guard",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41894.jpg",
+                  "image": null,
                   "kills": 7
                 },
                 {
@@ -14021,7 +14034,7 @@
                 {
                   "id": 687,
                   "name": "The Spirit Kings",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41565.jpg",
+                  "image": null,
                   "kills": 7
                 },
                 {
@@ -14046,7 +14059,7 @@
                 {
                   "id": 679,
                   "name": "The Stone Guard",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41894.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14064,7 +14077,7 @@
                 {
                   "id": 687,
                   "name": "The Spirit Kings",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41565.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -14089,7 +14102,7 @@
                 {
                   "id": 679,
                   "name": "The Stone Guard",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41894.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
@@ -14107,7 +14120,7 @@
                 {
                   "id": 687,
                   "name": "The Spirit Kings",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41565.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
@@ -14314,7 +14327,7 @@
                 {
                   "id": 683,
                   "name": "Protectors of the Endless",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41504.jpg",
+                  "image": null,
                   "kills": 22
                 },
                 {
@@ -14345,7 +14358,7 @@
                 {
                   "id": 683,
                   "name": "Protectors of the Endless",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41504.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
@@ -14376,7 +14389,7 @@
                 {
                   "id": 683,
                   "name": "Protectors of the Endless",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41504.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14407,7 +14420,7 @@
                 {
                   "id": 683,
                   "name": "Protectors of the Endless",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-41504.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14455,7 +14468,7 @@
                 {
                   "id": 816,
                   "name": "Council of Elders",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47506.jpg",
+                  "image": null,
                   "kills": 22
                 },
                 {
@@ -14467,7 +14480,7 @@
                 {
                   "id": 821,
                   "name": "Megaera",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47415.jpg",
+                  "image": null,
                   "kills": 20
                 },
                 {
@@ -14497,7 +14510,7 @@
                 {
                   "id": 817,
                   "name": "Iron Qon",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-46629.jpg",
+                  "image": null,
                   "kills": 16
                 },
                 {
@@ -14540,7 +14553,7 @@
                 {
                   "id": 816,
                   "name": "Council of Elders",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47506.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
@@ -14552,7 +14565,7 @@
                 {
                   "id": 821,
                   "name": "Megaera",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47415.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -14582,7 +14595,7 @@
                 {
                   "id": 817,
                   "name": "Iron Qon",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-46629.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -14625,7 +14638,7 @@
                 {
                   "id": 816,
                   "name": "Council of Elders",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47506.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14637,7 +14650,7 @@
                 {
                   "id": 821,
                   "name": "Megaera",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47415.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14667,7 +14680,7 @@
                 {
                   "id": 817,
                   "name": "Iron Qon",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-46629.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -14710,7 +14723,7 @@
                 {
                   "id": 816,
                   "name": "Council of Elders",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47506.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -14722,7 +14735,7 @@
                 {
                   "id": 821,
                   "name": "Megaera",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-47415.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -14752,7 +14765,7 @@
                 {
                   "id": 817,
                   "name": "Iron Qon",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-46629.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -14794,7 +14807,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 18
                 },
                 {
@@ -14866,7 +14879,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -14891,7 +14904,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 13
                 },
                 {
@@ -14963,7 +14976,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -14988,7 +15001,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -15060,7 +15073,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -15085,7 +15098,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 21
                 },
                 {
@@ -15157,7 +15170,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 8
                 },
                 {
@@ -15182,7 +15195,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 13
                 },
                 {
@@ -15254,7 +15267,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -15279,7 +15292,7 @@
                 {
                   "id": 849,
                   "name": "The Fallen Protectors",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48919.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -15351,7 +15364,7 @@
                 {
                   "id": 853,
                   "name": "Paragons of the Klaxxi",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-48676.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -15525,7 +15538,7 @@
                 {
                   "id": 1587,
                   "name": "Reliquary of Souls",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-21484.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -15537,7 +15550,7 @@
                 {
                   "id": 1589,
                   "name": "The Illidari Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-21419.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -15561,7 +15574,7 @@
                 {
                   "id": 1616,
                   "name": "Sartharion",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-27421.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -15603,7 +15616,7 @@
                 {
                   "id": 1641,
                   "name": "The Assembly of Iron",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-28324.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -15633,7 +15646,7 @@
                 {
                   "id": 1646,
                   "name": "Freya",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-29175.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-29176.jpg",
                   "kills": 1
                 },
                 {
@@ -15691,6 +15704,12 @@
                   "kills": 1
                 },
                 {
+                  "id": 1621,
+                  "name": "Champions of the Horde",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 1622,
                   "name": "Twin Val'kyr",
                   "image": null,
@@ -15726,6 +15745,12 @@
                   "name": "Champions of the Alliance",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1621,
+                  "name": "Champions of the Horde",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 1622,
@@ -15793,6 +15818,12 @@
                   "name": "Lady Deathwhisper",
                   "image": null,
                   "kills": 2
+                },
+                {
+                  "id": 1626,
+                  "name": "Icecrown Gunship Battle",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 1627,
@@ -15866,6 +15897,78 @@
                   "name": "Lord Marrowgar",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1625,
+                  "name": "Lady Deathwhisper",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1626,
+                  "name": "Icecrown Gunship Battle",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1627,
+                  "name": "Icecrown Gunship Battle",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1628,
+                  "name": "Deathbringer Saurfang",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1629,
+                  "name": "Festergut",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1630,
+                  "name": "Rotface",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1631,
+                  "name": "Professor Putricide",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1632,
+                  "name": "Blood Prince Council",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1633,
+                  "name": "Blood-Queen Lana'thel",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1634,
+                  "name": "Valithria Dreamwalker",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1635,
+                  "name": "Sindragosa",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1636,
+                  "name": "The Lich King",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -15885,6 +15988,12 @@
                   "name": "Lady Deathwhisper",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1626,
+                  "name": "Icecrown Gunship Battle",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 1627,
@@ -15933,6 +16042,18 @@
                   "name": "Valithria Dreamwalker",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1635,
+                  "name": "Sindragosa",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1636,
+                  "name": "The Lich King",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -15952,6 +16073,12 @@
                   "name": "Lady Deathwhisper",
                   "image": null,
                   "kills": 2
+                },
+                {
+                  "id": 1626,
+                  "name": "Icecrown Gunship Battle",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 1627,
@@ -16058,7 +16185,7 @@
                 {
                   "id": 158,
                   "name": "Ascendant Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-34823.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16095,7 +16222,7 @@
                 {
                   "id": 158,
                   "name": "Ascendant Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-34823.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16125,7 +16252,7 @@
                 {
                   "id": 169,
                   "name": "Omnotron Defense System",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-32684.jpg",
                   "kills": 3
                 },
                 {
@@ -16168,7 +16295,7 @@
                 {
                   "id": 169,
                   "name": "Omnotron Defense System",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-32684.jpg",
                   "kills": 1
                 },
                 {
@@ -16194,6 +16321,12 @@
                   "name": "Maloriak",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 174,
+                  "name": "Nefarian's End",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -16210,7 +16343,7 @@
                 {
                   "id": 154,
                   "name": "The Conclave of Wind",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-35234.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16373,7 +16506,7 @@
                 {
                   "id": 318,
                   "name": "Spine of Deathwing",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-35268.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16397,7 +16530,7 @@
                 {
                   "id": 1128,
                   "name": "Kargath Bladefist",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54674.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
@@ -16421,19 +16554,19 @@
                 {
                   "id": 1148,
                   "name": "Twin Ogron",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54385.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1153,
                   "name": "Ko'ragh",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54825.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1197,
                   "name": "Imperator Mar'gok",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54329.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -16446,7 +16579,7 @@
                 {
                   "id": 1128,
                   "name": "Kargath Bladefist",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54674.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -16470,19 +16603,19 @@
                 {
                   "id": 1148,
                   "name": "Twin Ogron",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54385.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1153,
                   "name": "Ko'ragh",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54825.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1197,
                   "name": "Imperator Mar'gok",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54329.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -16495,7 +16628,7 @@
                 {
                   "id": 1128,
                   "name": "Kargath Bladefist",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54674.jpg",
+                  "image": null,
                   "kills": 5
                 },
                 {
@@ -16519,19 +16652,19 @@
                 {
                   "id": 1148,
                   "name": "Twin Ogron",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54385.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1153,
                   "name": "Ko'ragh",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54825.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1197,
                   "name": "Imperator Mar'gok",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54329.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -16544,7 +16677,7 @@
                 {
                   "id": 1128,
                   "name": "Kargath Bladefist",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54674.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16568,19 +16701,19 @@
                 {
                   "id": 1148,
                   "name": "Twin Ogron",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54385.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1153,
                   "name": "Ko'ragh",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54825.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1197,
                   "name": "Imperator Mar'gok",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-54329.jpg",
+                  "image": null,
                   "kills": 0
                 }
               ]
@@ -16610,7 +16743,7 @@
                 {
                   "id": 1122,
                   "name": "Beastlord Darmac",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53541.jpg",
                   "kills": 7
                 },
                 {
@@ -16634,7 +16767,7 @@
                 {
                   "id": 1154,
                   "name": "The Blast Furnace",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53473.jpg",
                   "kills": 6
                 },
                 {
@@ -16663,10 +16796,22 @@
               "total": 10,
               "bosses": [
                 {
+                  "id": 1202,
+                  "name": "Oregorger",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 1155,
                   "name": "Hans'gar and Franzok",
                   "image": null,
                   "kills": 2
+                },
+                {
+                  "id": 1122,
+                  "name": "Beastlord Darmac",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53541.jpg",
+                  "kills": 0
                 },
                 {
                   "id": 1161,
@@ -16681,10 +16826,34 @@
                   "kills": 1
                 },
                 {
+                  "id": 1147,
+                  "name": "Operator Thogar",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1154,
+                  "name": "The Blast Furnace",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53473.jpg",
+                  "kills": 0
+                },
+                {
                   "id": 1162,
                   "name": "Kromog",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1203,
+                  "name": "The Iron Maidens",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 959,
+                  "name": "Blackhand",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -16708,7 +16877,7 @@
                 {
                   "id": 1122,
                   "name": "Beastlord Darmac",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53541.jpg",
                   "kills": 2
                 },
                 {
@@ -16732,7 +16901,7 @@
                 {
                   "id": 1154,
                   "name": "The Blast Furnace",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-53473.jpg",
                   "kills": 1
                 },
                 {
@@ -16768,7 +16937,7 @@
                 {
                   "id": 1426,
                   "name": "Hellfire Assault",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63404.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -16786,37 +16955,37 @@
                 {
                   "id": 1432,
                   "name": "Hellfire High Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63511.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 1396,
                   "name": "Kilrogg Deadeye",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62425.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1372,
                   "name": "Gorefiend",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61913.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1433,
                   "name": "Shadow-Lord Iskar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62227.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63003.jpg",
                   "kills": 0
                 },
                 {
                   "id": 1427,
                   "name": "Socrethar the Eternal",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61925.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1391,
                   "name": "Fel Lord Zakuun",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61830.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16828,19 +16997,19 @@
                 {
                   "id": 1394,
                   "name": "Tyrant Velhari",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62479.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1395,
                   "name": "Mannoroth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62410.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1438,
                   "name": "Archimonde",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62423.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -16853,7 +17022,7 @@
                 {
                   "id": 1426,
                   "name": "Hellfire Assault",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63404.jpg",
+                  "image": null,
                   "kills": 7
                 },
                 {
@@ -16871,37 +17040,37 @@
                 {
                   "id": 1432,
                   "name": "Hellfire High Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63511.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
                   "id": 1396,
                   "name": "Kilrogg Deadeye",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62425.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
                   "id": 1372,
                   "name": "Gorefiend",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61913.jpg",
+                  "image": null,
                   "kills": 5
                 },
                 {
                   "id": 1433,
                   "name": "Shadow-Lord Iskar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62227.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63003.jpg",
                   "kills": 2
                 },
                 {
                   "id": 1427,
                   "name": "Socrethar the Eternal",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61925.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
                   "id": 1391,
                   "name": "Fel Lord Zakuun",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61830.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -16913,19 +17082,19 @@
                 {
                   "id": 1394,
                   "name": "Tyrant Velhari",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62479.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1395,
                   "name": "Mannoroth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62410.jpg",
+                  "image": null,
                   "kills": 3
                 },
                 {
                   "id": 1438,
                   "name": "Archimonde",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62423.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -16938,7 +17107,7 @@
                 {
                   "id": 1426,
                   "name": "Hellfire Assault",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63404.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -16956,37 +17125,37 @@
                 {
                   "id": 1432,
                   "name": "Hellfire High Council",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63511.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1396,
                   "name": "Kilrogg Deadeye",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62425.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1372,
                   "name": "Gorefiend",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61913.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1433,
                   "name": "Shadow-Lord Iskar",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62227.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-63003.jpg",
                   "kills": 1
                 },
                 {
                   "id": 1427,
                   "name": "Socrethar the Eternal",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61925.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1391,
                   "name": "Fel Lord Zakuun",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-61830.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -16998,19 +17167,19 @@
                 {
                   "id": 1394,
                   "name": "Tyrant Velhari",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62479.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1395,
                   "name": "Mannoroth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62410.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1438,
                   "name": "Archimonde",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-62423.jpg",
+                  "image": null,
                   "kills": 0
                 }
               ]
@@ -17131,19 +17300,19 @@
                 {
                   "id": 1819,
                   "name": "Odyn",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-67230.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 1830,
                   "name": "Guarm",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-70104.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 1829,
                   "name": "Helya",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-65043.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -17197,7 +17366,7 @@
                 {
                   "id": 1761,
                   "name": "High Botanist Tel'arn",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-70823.jpg",
                   "kills": 1
                 },
                 {
@@ -17264,7 +17433,7 @@
                 {
                   "id": 1761,
                   "name": "High Botanist Tel'arn",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-70823.jpg",
                   "kills": 1
                 },
                 {
@@ -17312,7 +17481,7 @@
                 {
                   "id": 1856,
                   "name": "Harjatan",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-74438.jpg",
                   "kills": 2
                 },
                 {
@@ -17373,7 +17542,7 @@
                 {
                   "id": 1856,
                   "name": "Harjatan",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-74438.jpg",
                   "kills": 5
                 },
                 {
@@ -17434,7 +17603,7 @@
                 {
                   "id": 1856,
                   "name": "Harjatan",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-74438.jpg",
                   "kills": 2
                 },
                 {
@@ -17448,6 +17617,30 @@
                   "name": "Mistress Sassz'ine",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 1896,
+                  "name": "The Desolate Host",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1897,
+                  "name": "Maiden of Vigilance",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1873,
+                  "name": "Fallen Avatar",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 1898,
+                  "name": "Kil'jaeden",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -17461,6 +17654,12 @@
               "completed": 10,
               "total": 11,
               "bosses": [
+                {
+                  "id": 1992,
+                  "name": "Garothi Worldbreaker",
+                  "image": null,
+                  "kills": 0
+                },
                 {
                   "id": 1987,
                   "name": "Felhounds of Sargeras",
@@ -17494,13 +17693,13 @@
                 {
                   "id": 2004,
                   "name": "Kin'garoth",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-77748.jpg",
                   "kills": 1
                 },
                 {
                   "id": 1986,
                   "name": "The Coven of Shivarra",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78463.jpg",
                   "kills": 1
                 },
                 {
@@ -17567,13 +17766,13 @@
                 {
                   "id": 2004,
                   "name": "Kin'garoth",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-77748.jpg",
                   "kills": 15
                 },
                 {
                   "id": 1986,
                   "name": "The Coven of Shivarra",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78463.jpg",
                   "kills": 11
                 },
                 {
@@ -17640,13 +17839,13 @@
                 {
                   "id": 2004,
                   "name": "Kin'garoth",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-77748.jpg",
                   "kills": 9
                 },
                 {
                   "id": 1986,
                   "name": "The Coven of Shivarra",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78463.jpg",
                   "kills": 5
                 },
                 {
@@ -17713,13 +17912,13 @@
                 {
                   "id": 2004,
                   "name": "Kin'garoth",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-77748.jpg",
                   "kills": 4
                 },
                 {
                   "id": 1986,
                   "name": "The Coven of Shivarra",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78463.jpg",
                   "kills": 4
                 },
                 {
@@ -17761,7 +17960,7 @@
                 {
                   "id": 2167,
                   "name": "MOTHER",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-81077.jpg",
                   "kills": 1
                 },
                 {
@@ -17785,7 +17984,7 @@
                 {
                   "id": 2195,
                   "name": "Zul, Reborn",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78853.jpg",
                   "kills": 1
                 },
                 {
@@ -17797,7 +17996,7 @@
                 {
                   "id": 2147,
                   "name": "G'huun",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-85632.jpg",
                   "kills": 1
                 }
               ]
@@ -17816,7 +18015,7 @@
                 {
                   "id": 2167,
                   "name": "MOTHER",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-81077.jpg",
                   "kills": 3
                 },
                 {
@@ -17840,7 +18039,7 @@
                 {
                   "id": 2195,
                   "name": "Zul, Reborn",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78853.jpg",
                   "kills": 2
                 },
                 {
@@ -17852,7 +18051,7 @@
                 {
                   "id": 2147,
                   "name": "G'huun",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-85632.jpg",
                   "kills": 2
                 }
               ]
@@ -17871,7 +18070,7 @@
                 {
                   "id": 2167,
                   "name": "MOTHER",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-81077.jpg",
                   "kills": 8
                 },
                 {
@@ -17895,7 +18094,7 @@
                 {
                   "id": 2195,
                   "name": "Zul, Reborn",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78853.jpg",
                   "kills": 3
                 },
                 {
@@ -17907,7 +18106,7 @@
                 {
                   "id": 2147,
                   "name": "G'huun",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-85632.jpg",
                   "kills": 3
                 }
               ]
@@ -17926,8 +18125,44 @@
                 {
                   "id": 2167,
                   "name": "MOTHER",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-81077.jpg",
                   "kills": 3
+                },
+                {
+                  "id": 2146,
+                  "name": "Fetid Devourer",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2169,
+                  "name": "Zek'voz, Herald of N'Zoth",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2166,
+                  "name": "Vectis",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2195,
+                  "name": "Zul, Reborn",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-78853.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2194,
+                  "name": "Mythrax the Unraveler",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2147,
+                  "name": "G'huun",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-85632.jpg",
+                  "kills": 0
                 }
               ]
             }
@@ -17948,10 +18183,28 @@
                   "kills": 1
                 },
                 {
+                  "id": 2344,
+                  "name": "Champion of the Light",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2325,
                   "name": "Grong, the Jungle Lord",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2340,
+                  "name": "Grong, the Revenant",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2323,
+                  "name": "Jadefire Masters",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 2341,
@@ -17968,7 +18221,7 @@
                 {
                   "id": 2330,
                   "name": "Conclave of the Chosen",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89052.jpg",
                   "kills": 1
                 },
                 {
@@ -18009,10 +18262,28 @@
                   "kills": 3
                 },
                 {
+                  "id": 2344,
+                  "name": "Champion of the Light",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2325,
                   "name": "Grong, the Jungle Lord",
                   "image": null,
                   "kills": 2
+                },
+                {
+                  "id": 2340,
+                  "name": "Grong, the Revenant",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2323,
+                  "name": "Jadefire Masters",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 2341,
@@ -18029,7 +18300,7 @@
                 {
                   "id": 2330,
                   "name": "Conclave of the Chosen",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89052.jpg",
                   "kills": 2
                 },
                 {
@@ -18070,10 +18341,28 @@
                   "kills": 8
                 },
                 {
+                  "id": 2344,
+                  "name": "Champion of the Light",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2325,
                   "name": "Grong, the Jungle Lord",
                   "image": null,
                   "kills": 9
+                },
+                {
+                  "id": 2340,
+                  "name": "Grong, the Revenant",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2323,
+                  "name": "Jadefire Masters",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 2341,
@@ -18090,7 +18379,7 @@
                 {
                   "id": 2330,
                   "name": "Conclave of the Chosen",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89052.jpg",
                   "kills": 4
                 },
                 {
@@ -18131,16 +18420,70 @@
                   "kills": 7
                 },
                 {
+                  "id": 2344,
+                  "name": "Champion of the Light",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2325,
                   "name": "Grong, the Jungle Lord",
                   "image": null,
                   "kills": 5
                 },
                 {
+                  "id": 2340,
+                  "name": "Grong, the Revenant",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2323,
+                  "name": "Jadefire Masters",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2341,
                   "name": "Jadefire Masters",
                   "image": null,
                   "kills": 5
+                },
+                {
+                  "id": 2342,
+                  "name": "Opulence",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2330,
+                  "name": "Conclave of the Chosen",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89052.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2335,
+                  "name": "King Rastakhan",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2334,
+                  "name": "High Tinker Mekkatorque",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2337,
+                  "name": "Stormwall Blockade",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2343,
+                  "name": "Lady Jaina Proudmoore",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -18157,13 +18500,13 @@
                 {
                   "id": 2328,
                   "name": "The Restless Cabal",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-88850.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2332,
                   "name": "Uu'nat, Harbinger of the Void",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-88864.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -18181,49 +18524,49 @@
                 {
                   "id": 2352,
                   "name": "Abyssal Commander Sivara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91072.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2347,
                   "name": "Blackwater Behemoth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91379.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2353,
                   "name": "Radiance of Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89445.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2354,
                   "name": "Lady Ashvane",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91478.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2351,
                   "name": "Orgozoa",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91613.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91258.jpg",
                   "kills": 1
                 },
                 {
                   "id": 2359,
                   "name": "The Queen's Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92223.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2349,
                   "name": "Za'qul, Harbinger of Ny'alotha",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90895.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2361,
                   "name": "Queen Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-86567.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-80968.jpg",
                   "kills": 1
                 }
               ]
@@ -18236,49 +18579,49 @@
                 {
                   "id": 2352,
                   "name": "Abyssal Commander Sivara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91072.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
                   "id": 2347,
                   "name": "Blackwater Behemoth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91379.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
                   "id": 2353,
                   "name": "Radiance of Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89445.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
                   "id": 2354,
                   "name": "Lady Ashvane",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91478.jpg",
+                  "image": null,
                   "kills": 5
                 },
                 {
                   "id": 2351,
                   "name": "Orgozoa",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91613.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91258.jpg",
                   "kills": 3
                 },
                 {
                   "id": 2359,
                   "name": "The Queen's Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92223.jpg",
+                  "image": null,
                   "kills": 3
                 },
                 {
                   "id": 2349,
                   "name": "Za'qul, Harbinger of Ny'alotha",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90895.jpg",
+                  "image": null,
                   "kills": 3
                 },
                 {
                   "id": 2361,
                   "name": "Queen Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-86567.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-80968.jpg",
                   "kills": 1
                 }
               ]
@@ -18291,49 +18634,49 @@
                 {
                   "id": 2352,
                   "name": "Abyssal Commander Sivara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91072.jpg",
+                  "image": null,
                   "kills": 13
                 },
                 {
                   "id": 2347,
                   "name": "Blackwater Behemoth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91379.jpg",
+                  "image": null,
                   "kills": 14
                 },
                 {
                   "id": 2353,
                   "name": "Radiance of Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89445.jpg",
+                  "image": null,
                   "kills": 14
                 },
                 {
                   "id": 2354,
                   "name": "Lady Ashvane",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91478.jpg",
+                  "image": null,
                   "kills": 14
                 },
                 {
                   "id": 2351,
                   "name": "Orgozoa",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91613.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91258.jpg",
                   "kills": 14
                 },
                 {
                   "id": 2359,
                   "name": "The Queen's Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92223.jpg",
+                  "image": null,
                   "kills": 12
                 },
                 {
                   "id": 2349,
                   "name": "Za'qul, Harbinger of Ny'alotha",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90895.jpg",
+                  "image": null,
                   "kills": 11
                 },
                 {
                   "id": 2361,
                   "name": "Queen Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-86567.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-80968.jpg",
                   "kills": 11
                 }
               ]
@@ -18346,49 +18689,49 @@
                 {
                   "id": 2352,
                   "name": "Abyssal Commander Sivara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91072.jpg",
+                  "image": null,
                   "kills": 9
                 },
                 {
                   "id": 2347,
                   "name": "Blackwater Behemoth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91379.jpg",
+                  "image": null,
                   "kills": 8
                 },
                 {
                   "id": 2353,
                   "name": "Radiance of Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-89445.jpg",
+                  "image": null,
                   "kills": 10
                 },
                 {
                   "id": 2354,
                   "name": "Lady Ashvane",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91478.jpg",
+                  "image": null,
                   "kills": 7
                 },
                 {
                   "id": 2351,
                   "name": "Orgozoa",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91613.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-91258.jpg",
                   "kills": 3
                 },
                 {
                   "id": 2359,
                   "name": "The Queen's Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92223.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2349,
                   "name": "Za'qul, Harbinger of Ny'alotha",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90895.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2361,
                   "name": "Queen Azshara",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-86567.jpg",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-80968.jpg",
                   "kills": 0
                 }
               ]
@@ -18422,15 +18765,39 @@
                   "kills": 1
                 },
                 {
+                  "id": 2377,
+                  "name": "Dark Inquisitor Xanesh",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2372,
                   "name": "The Hivemind",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92906.jpg",
                   "kills": 1
+                },
+                {
+                  "id": 2367,
+                  "name": "Shad'har the Insatiable",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2373,
+                  "name": "Drest'agath",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93541.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2374,
+                  "name": "Il'gynoth, Corruption Reborn",
+                  "image": null,
+                  "kills": 0
                 },
                 {
                   "id": 2370,
                   "name": "Vexiona",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93182.jpg",
                   "kills": 1
                 },
                 {
@@ -18438,6 +18805,18 @@
                   "name": "Ra-den the Despoiled",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2366,
+                  "name": "Carapace of N'Zoth",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2375,
+                  "name": "N'Zoth the Corruptor",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -18473,7 +18852,7 @@
                 {
                   "id": 2372,
                   "name": "The Hivemind",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92906.jpg",
                   "kills": 8
                 },
                 {
@@ -18485,7 +18864,7 @@
                 {
                   "id": 2373,
                   "name": "Drest'agath",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93541.jpg",
                   "kills": 6
                 },
                 {
@@ -18497,7 +18876,7 @@
                 {
                   "id": 2370,
                   "name": "Vexiona",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93182.jpg",
                   "kills": 5
                 },
                 {
@@ -18544,10 +18923,58 @@
                   "kills": 4
                 },
                 {
+                  "id": 2377,
+                  "name": "Dark Inquisitor Xanesh",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2372,
                   "name": "The Hivemind",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-92906.jpg",
                   "kills": 1
+                },
+                {
+                  "id": 2367,
+                  "name": "Shad'har the Insatiable",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2373,
+                  "name": "Drest'agath",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93541.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2374,
+                  "name": "Il'gynoth, Corruption Reborn",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2370,
+                  "name": "Vexiona",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-93182.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2364,
+                  "name": "Ra-den the Despoiled",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2366,
+                  "name": "Carapace of N'Zoth",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2375,
+                  "name": "N'Zoth the Corruptor",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -18568,6 +18995,42 @@
                   "kills": 1
                 },
                 {
+                  "id": 2429,
+                  "name": "Huntsman Altimor",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95540.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2422,
+                  "name": "Sun King's Salvation",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95923.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2418,
+                  "name": "Artificer Xy'mox",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2428,
+                  "name": "Hungering Destroyer",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2420,
+                  "name": "Lady Inerva Darkvein",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2426,
+                  "name": "The Council of Blood",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-96708.jpg",
+                  "kills": 0
+                },
+                {
                   "id": 2394,
                   "name": "Sludgefist",
                   "image": null,
@@ -18578,6 +19041,12 @@
                   "name": "Stone Legion Generals",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2424,
+                  "name": "Sire Denathrius",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -18595,13 +19064,13 @@
                 {
                   "id": 2429,
                   "name": "Huntsman Altimor",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95540.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2422,
                   "name": "Sun King's Salvation",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95923.jpg",
                   "kills": 2
                 },
                 {
@@ -18625,7 +19094,7 @@
                 {
                   "id": 2426,
                   "name": "The Council of Blood",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-96708.jpg",
                   "kills": 1
                 },
                 {
@@ -18639,6 +19108,12 @@
                   "name": "Stone Legion Generals",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2424,
+                  "name": "Sire Denathrius",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -18656,13 +19131,13 @@
                 {
                   "id": 2429,
                   "name": "Huntsman Altimor",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95540.jpg",
                   "kills": 2
                 },
                 {
                   "id": 2422,
                   "name": "Sun King's Salvation",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-95923.jpg",
                   "kills": 3
                 },
                 {
@@ -18686,7 +19161,7 @@
                 {
                   "id": 2426,
                   "name": "The Council of Blood",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-96708.jpg",
                   "kills": 1
                 },
                 {
@@ -18720,16 +19195,52 @@
               "total": 8,
               "bosses": [
                 {
+                  "id": 2480,
+                  "name": "Eranog",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-107035.jpg",
+                  "kills": 0
+                },
+                {
                   "id": 2500,
                   "name": "Terros",
                   "image": null,
                   "kills": 1
                 },
                 {
+                  "id": 2486,
+                  "name": "The Primal Council",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2482,
                   "name": "Sennarth, the Cold Breath",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2502,
+                  "name": "Dathea, Ascended",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2491,
+                  "name": "Kurog Grimtotem",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-109237.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2493,
+                  "name": "Broodkeeper Diurna",
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-107422.jpg",
+                  "kills": 0
+                },
+                {
+                  "id": 2499,
+                  "name": "Raszageth the Storm-Eater",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -18746,25 +19257,25 @@
                 {
                   "id": 2522,
                   "name": "Kazzara, the Hellforged",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111505.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2529,
                   "name": "The Amalgamation Chamber",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111850.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2530,
                   "name": "The Forgotten Experiments",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111749.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2524,
                   "name": "Assault of the Zaqali",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111276.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -18788,13 +19299,13 @@
                 {
                   "id": 2523,
                   "name": "Echo of Neltharion",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-94374.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2520,
                   "name": "Scalecommander Sarkareth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111664.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -18807,25 +19318,25 @@
                 {
                   "id": 2522,
                   "name": "Kazzara, the Hellforged",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111505.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
                   "id": 2529,
                   "name": "The Amalgamation Chamber",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111850.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2530,
                   "name": "The Forgotten Experiments",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111749.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2524,
                   "name": "Assault of the Zaqali",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111276.jpg",
+                  "image": null,
                   "kills": 1
                 },
                 {
@@ -18849,13 +19360,13 @@
                 {
                   "id": 2523,
                   "name": "Echo of Neltharion",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-94374.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2520,
                   "name": "Scalecommander Sarkareth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111664.jpg",
+                  "image": null,
                   "kills": 0
                 }
               ]
@@ -18868,25 +19379,25 @@
                 {
                   "id": 2522,
                   "name": "Kazzara, the Hellforged",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111505.jpg",
+                  "image": null,
                   "kills": 5
                 },
                 {
                   "id": 2529,
                   "name": "The Amalgamation Chamber",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111850.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
                   "id": 2530,
                   "name": "The Forgotten Experiments",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111749.jpg",
+                  "image": null,
                   "kills": 6
                 },
                 {
                   "id": 2524,
                   "name": "Assault of the Zaqali",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111276.jpg",
+                  "image": null,
                   "kills": 5
                 },
                 {
@@ -18910,13 +19421,13 @@
                 {
                   "id": 2523,
                   "name": "Echo of Neltharion",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-94374.jpg",
+                  "image": null,
                   "kills": 4
                 },
                 {
                   "id": 2520,
                   "name": "Scalecommander Sarkareth",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-111664.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -18958,7 +19469,7 @@
                 {
                   "id": 2553,
                   "name": "Larodar, Keeper of the Flame",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-115925.jpg",
                   "kills": 2
                 },
                 {
@@ -19011,10 +19522,40 @@
                   "kills": 1
                 },
                 {
+                  "id": 2555,
+                  "name": "Council of Dreams",
+                  "image": null,
+                  "kills": 0
+                },
+                {
                   "id": 2553,
                   "name": "Larodar, Keeper of the Flame",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-115925.jpg",
                   "kills": 1
+                },
+                {
+                  "id": 2556,
+                  "name": "Nymue, Weaver of the Cycle",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2563,
+                  "name": "Smolderon",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2565,
+                  "name": "Tindral Sageswift, Seer of the Flame",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2519,
+                  "name": "Fyrakk the Blazing",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -19050,7 +19591,7 @@
                 {
                   "id": 2553,
                   "name": "Larodar, Keeper of the Flame",
-                  "image": null,
+                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-115925.jpg",
                   "kills": 2
                 },
                 {
@@ -19092,7 +19633,7 @@
                 {
                   "id": 2795,
                   "name": "Chimaerus the Undreamt God",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-124152.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -19105,7 +19646,7 @@
                 {
                   "id": 2795,
                   "name": "Chimaerus the Undreamt God",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-124152.jpg",
+                  "image": null,
                   "kills": 3
                 }
               ]
@@ -19149,6 +19690,12 @@
                   "name": "Lightblinded Vanguard",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2738,
+                  "name": "Crown of the Cosmos",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -19174,6 +19721,24 @@
                   "name": "Fallen-King Salhadaar",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2735,
+                  "name": "Vaelgor & Ezzorak",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2737,
+                  "name": "Lightblinded Vanguard",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2738,
+                  "name": "Crown of the Cosmos",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -19190,7 +19755,7 @@
                 {
                   "id": 2849,
                   "name": "Nymrissa Wavecaller",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-117058.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -19208,25 +19773,25 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143999.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2874,
                   "name": "Entombed Sentinels",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143436.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2894,
                   "name": "The Lost Explorers",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142158.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2882,
                   "name": "Vashnik the Malignant",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-94300.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -19250,7 +19815,7 @@
                 {
                   "id": 2895,
                   "name": "Ula'tek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-145471.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -19268,7 +19833,7 @@
                 {
                   "id": 2795,
                   "name": "Chimaerus the Undreamt God",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-124152.jpg",
+                  "image": null,
                   "kills": 1
                 }
               ]
@@ -19281,7 +19846,7 @@
                 {
                   "id": 2795,
                   "name": "Chimaerus the Undreamt God",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-124152.jpg",
+                  "image": null,
                   "kills": 3
                 }
               ]
@@ -19325,6 +19890,12 @@
                   "name": "Lightblinded Vanguard",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2738,
+                  "name": "Crown of the Cosmos",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             },
@@ -19350,6 +19921,24 @@
                   "name": "Fallen-King Salhadaar",
                   "image": null,
                   "kills": 1
+                },
+                {
+                  "id": 2735,
+                  "name": "Vaelgor & Ezzorak",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2737,
+                  "name": "Lightblinded Vanguard",
+                  "image": null,
+                  "kills": 0
+                },
+                {
+                  "id": 2738,
+                  "name": "Crown of the Cosmos",
+                  "image": null,
+                  "kills": 0
                 }
               ]
             }
@@ -19366,7 +19955,7 @@
                 {
                   "id": 2849,
                   "name": "Nymrissa Wavecaller",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-117058.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -19384,25 +19973,25 @@
                 {
                   "id": 2888,
                   "name": "Nek'zali the Soulcoiler",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143999.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2874,
                   "name": "Entombed Sentinels",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-143436.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2894,
                   "name": "The Lost Explorers",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-142158.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2882,
                   "name": "Vashnik the Malignant",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-94300.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -19426,7 +20015,7 @@
                 {
                   "id": 2895,
                   "name": "Ula'tek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-145471.jpg",
+                  "image": null,
                   "kills": 2
                 }
               ]
@@ -19450,7 +20039,7 @@
                 {
                   "id": 2611,
                   "name": "The Bloodbound Horror",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90742.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
@@ -19480,13 +20069,13 @@
                 {
                   "id": 2608,
                   "name": "The Silken Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-116538.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2602,
                   "name": "Queen Ansurek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-119403.jpg",
+                  "image": null,
                   "kills": 0
                 }
               ]
@@ -19505,7 +20094,7 @@
                 {
                   "id": 2611,
                   "name": "The Bloodbound Horror",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90742.jpg",
+                  "image": null,
                   "kills": 3
                 },
                 {
@@ -19535,13 +20124,13 @@
                 {
                   "id": 2608,
                   "name": "The Silken Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-116538.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
                   "id": 2602,
                   "name": "Queen Ansurek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-119403.jpg",
+                  "image": null,
                   "kills": 3
                 }
               ]
@@ -19560,7 +20149,7 @@
                 {
                   "id": 2611,
                   "name": "The Bloodbound Horror",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-90742.jpg",
+                  "image": null,
                   "kills": 2
                 },
                 {
@@ -19590,13 +20179,13 @@
                 {
                   "id": 2608,
                   "name": "The Silken Court",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-116538.jpg",
+                  "image": null,
                   "kills": 0
                 },
                 {
                   "id": 2602,
                   "name": "Queen Ansurek",
-                  "image": "https://render.worldofwarcraft.com/eu/npcs/zoom/creature-display-119403.jpg",
+                  "image": null,
                   "kills": 0
                 }
               ]
@@ -22909,58 +23498,58 @@
       ],
       "mythicPlusRanks": {
         "overall": {
-          "world": 1359921,
-          "region": 398410,
+          "world": 1360505,
+          "region": 398472,
           "realm": 5425
         },
         "class": {
-          "world": 227732,
-          "region": 61674,
+          "world": 227820,
+          "region": 61681,
           "realm": 838
         },
         "tank": {
-          "world": 703131,
-          "region": 221637,
+          "world": 703375,
+          "region": 221654,
           "realm": 2886
         },
         "class_tank": {
-          "world": 159173,
-          "region": 50466,
+          "world": 159212,
+          "region": 50471,
           "realm": 674
         },
         "healer": {
-          "world": 402632,
-          "region": 121942,
+          "world": 402783,
+          "region": 121955,
           "realm": 1626
         },
         "class_healer": {
-          "world": 115741,
-          "region": 32735,
+          "world": 115775,
+          "region": 32736,
           "realm": 489
         },
         "dps": {
-          "world": 1897767,
-          "region": 588582,
+          "world": 1898435,
+          "region": 588650,
           "realm": 7397
         },
         "class_dps": {
-          "world": 217729,
-          "region": 56808,
+          "world": 217809,
+          "region": 56813,
           "realm": 648
         },
         "spec_65": {
-          "world": 115741,
-          "region": 32735,
+          "world": 115775,
+          "region": 32736,
           "realm": 489
         },
         "spec_66": {
-          "world": 159172,
-          "region": 50466,
+          "world": 159211,
+          "region": 50471,
           "realm": 674
         },
         "spec_70": {
-          "world": 217729,
-          "region": 56808,
+          "world": 217809,
+          "region": 56813,
           "realm": 648
         }
       },
